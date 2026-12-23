@@ -1,0 +1,11 @@
+{
+  "id": "plandalf",
+  "name": "Plandalf",
+  "version": "1.0.0",
+  "description": "Add Buy buttons, inline Checkouts and Deadline timers to dashboard and space feeds.",
+  "homepage": "https://github.com/plandalf/humhub-plandalf",
+  "keywords": ["checkout", "timer", "plandalf"],
+  "authors": [{"name": "Plandalf"}],
+  "humhub": {"minVersion": "1.19.6", "maxVersion": "1.19"},
+  "licence": "AGPL-3.0-only"
+}
